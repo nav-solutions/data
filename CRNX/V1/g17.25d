@@ -1,0 +1,29 @@
+1.0                 COMPACT RINEX FORMAT                    CRINEX VERS   / TYPE
+RNX2CRX ver.4.2.0                       11-Dec-26 08:32     CRINEX PROG / DATE
+     2              OBSERVATION DATA    M (MIXED)           RINEX VERSION / TYPE
+IRKJ                                                        MARKER NAME
+    30                                                      INTERVAL
+  2025     7    29     0    30    0.0000000     GPS         TIME OF FIRST OBS
+     2    C1    L1                                          # / TYPES OF OBSERV
+                                                            END OF HEADER
+&25  7 29  0 51  0.0000000  0  1G17
+
+3&25155817169 3&132194654659
+                3
+
+19349646 101678480   1
+              2 &
+
+16779 81014
+                3
+
+-4572
+              3 &
+
+6932
+                3
+
+-9884 3&132703915951
+              4 &
+
+10705 102077953
